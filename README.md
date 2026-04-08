@@ -1,20 +1,17 @@
-# Veyon - Virtual Eye On Networks
+# Matthan
 
-[![.github/workflows/build.yml](https://github.com/veyon/veyon/actions/workflows/build.yml/badge.svg?branch=4.5)](https://github.com/veyon/veyon/actions/workflows/build.yml)
-[![Latest stable release](https://img.shields.io/github/release/veyon/veyon.svg?maxAge=3600)](https://github.com/veyon/veyon/releases)
-[![Overall downloads on Github](https://img.shields.io/github/downloads/veyon/veyon/total.svg?maxAge=3600)](https://github.com/veyon/veyon/releases)
-[![Documentation Status](https://readthedocs.org/projects/veyon/badge/?version=latest)](https://docs.veyon.io/)
-[![Localise on Transifex](https://img.shields.io/badge/localise-on_transifex-green.svg)](https://www.transifex.com/veyon-solutions/veyon/)
+[![Latest stable release](https://img.shields.io/github/release/Cauuthpzx/Matthan.svg?maxAge=3600)](https://github.com/Cauuthpzx/Matthan/releases)
+[![Overall downloads on Github](https://img.shields.io/github/downloads/Cauuthpzx/Matthan/total.svg?maxAge=3600)](https://github.com/Cauuthpzx/Matthan/releases)
 [![license](https://img.shields.io/badge/license-GPLv2-green.svg)](LICENSE)
 
 
-## What is Veyon?
+## What is Matthan?
 
-Veyon is a free and open source software for monitoring and controlling
-computers across multiple platforms. Veyon supports you in teaching in digital
+Matthan is a free and open source software for monitoring and controlling
+computers across multiple platforms. Matthan supports you in teaching in digital
 learning environments, performing virtual trainings or giving remote support.
 
-The following features are available in Veyon:
+The following features are available in Matthan:
 
   * Overview: monitor all computers in one or multiple locations or classrooms
   * Remote access: view or control computers to watch and support users
@@ -38,22 +35,22 @@ See the file COPYING for the GNU GENERAL PUBLIC LICENSE.
 ## Installation and configuration
 
 Please refer to the official Veyon Administrator Manual at https://docs.veyon.io/en/latest/admin/index.html
-for information on the installation and configuration of Veyon.
+for information on the installation and configuration of Matthan (based on the upstream Veyon project).
 
 
 ## Usage
 
 Please refer to the official Veyon User Manual at https://docs.veyon.io/en/latest/user/index.html
-for information on how to use Veyon.
+for information on how to use Matthan (based on the upstream Veyon project).
 
 
-## Veyon on Linux
+## Matthan on Linux
 
 ### Downloading sources
 
 First grab the latest sources by cloning the Git repository and fetching all submodules:
 
-	git clone --recursive https://github.com/veyon/veyon.git && cd veyon
+	git clone --recursive https://github.com/Cauuthpzx/Matthan.git && cd Matthan
 
 
 ### Installing dependencies
@@ -129,7 +126,7 @@ For generating a package you can run
 
 	fakeroot make package
 
-Then you'll get something like veyon_x.y.z_arch.deb or veyon-x.y.z.arch.rpm
+Then you'll get something like matthan_x.y.z_arch.deb or matthan-x.y.z.arch.rpm
 
 Alternatively you can install the built binaries directly (not recommended for
 production systems) by running the following command as root:
@@ -138,28 +135,26 @@ production systems) by running the following command as root:
 
 ### Arch linux
 
-A PKGBUILD can be found in the [AUR](https://aur.archlinux.org/packages/veyon/).
+A PKGBUILD can be found in the [AUR](https://aur.archlinux.org/packages/veyon/) for the upstream Veyon project.
 
 ### PPA
 
-This PPA contains official Veyon packages for Ubuntu suitable for use both on desktop computers and ARM boards (e.g. Raspberry Pi). Even though only packages for LTS releases are available they should work for subsequent non-LTS releases as well.
+The following PPA contains Veyon packages for Ubuntu suitable for use both on desktop computers and ARM boards (e.g. Raspberry Pi). Even though only packages for LTS releases are available they should work for subsequent non-LTS releases as well.
 
 	sudo add-apt-repository ppa:veyon/stable
 	sudo apt-get update
 
 ## Join development
 
-If you are interested in Veyon, its programming, artwork, testing or something like that, you're welcome to participate in the development of Veyon!
+If you are interested in Matthan, its programming, artwork, testing or something like that, you're welcome to participate in the development of Matthan!
 
-Before starting the implementation of a new feature, please always open an issue at https://github.com/veyon/veyon/issues to start a discussion about your intended implementation. There may be different ideas, improvements, hints or maybe an already ongoing work on this feature.
+Before starting the implementation of a new feature, please always open an issue at https://github.com/Cauuthpzx/Matthan/issues to start a discussion about your intended implementation. There may be different ideas, improvements, hints or maybe an already ongoing work on this feature.
 
 ## Join translation team
 
-Veyon and its documentation are translated at the Transifex platform. Please go to https://www.transifex.com/veyon-solutions/veyon and join the corresponding translation team. Please DO NOT submit pull requests for modified translation files since this would require manual Transifex synchronizations on our side.
+Matthan and its documentation are translated at the Transifex platform. Please go to https://www.transifex.com/veyon-solutions/veyon and join the corresponding translation team. Please DO NOT submit pull requests for modified translation files since this would require manual Transifex synchronizations on our side.
 
 ## More information
 
-* https://veyon.io/
-* https://docs.veyon.io/
-* https://facebook.com/veyon.io/
-* https://twitter.com/veyon_io
+* https://github.com/Cauuthpzx/Matthan
+* Upstream Veyon documentation: https://docs.veyon.io/
